@@ -1,0 +1,12 @@
+opencv-python-headless
+torch
+torchvision
+segmentation-models-pytorch
+streamlit
+numpy
+pillow
+matplotlib
+pandas
+huggingface_hub
+albumentations
+tqdm
